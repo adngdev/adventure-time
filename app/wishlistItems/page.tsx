@@ -18,7 +18,7 @@ const WishlistItemPage = async () => {
     <TableRow key={item.id}>
       <TableCell>{item.name}</TableCell>
       <TableCell>{item.location}</TableCell>
-      <TableCell>{item.created_at.toLocaleDateString()}</TableCell>
+      <TableCell>{item.created_at.toLocaleDateString("en-AU")}</TableCell>
       <TableCell>{item.added_by_user}</TableCell>
     </TableRow>
   ));
@@ -32,7 +32,7 @@ const WishlistItemPage = async () => {
             <TableRow>
               <TableHead>Name</TableHead>
               <TableHead>Location</TableHead>
-              <TableHead>Created At</TableHead>
+              <TableHead>Created at</TableHead>
               <TableHead>Added by</TableHead>
             </TableRow>
           </TableHeader>
